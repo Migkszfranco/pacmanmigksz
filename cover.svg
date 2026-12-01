@@ -1,38 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Capa de modelo de jogo">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0b1120" />
-      <stop offset="1" stop-color="#1e3a8a" />
-    </linearGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity="0.07" />
-    </pattern>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  
+  <rect width="800" height="450" fill="#1e3a2f" />
+  
+  
+  <rect x="12" y="12" width="776" height="426" rx="16" fill="none" stroke="#854d0e" stroke-width="24" />
+  <rect x="24" y="24" width="752" height="402" rx="8" fill="none" stroke="#a16207" stroke-width="4" />
 
-  <rect width="800" height="450" fill="url(#bg)" />
-  <rect width="800" height="450" fill="url(#grid)" />
-  <circle cx="690" cy="60" r="150" fill="#3b82f6" opacity="0.2" />
-
-  <g font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif">
-    <text x="56" y="72" fill="#93c5fd" font-size="15" font-weight="800" letter-spacing="4">JOGOS VR</text>
-
-    <g transform="translate(520 130)">
-      <circle cx="90" cy="90" r="86" fill="none" stroke="#334155" stroke-width="14" />
-      <circle cx="90" cy="90" r="56" fill="none" stroke="#f59e0b" stroke-width="14" />
-      <circle cx="90" cy="90" r="26" fill="#3b82f6" />
-      <circle cx="90" cy="90" r="8" fill="#ffffff" />
-    </g>
-
-    <text x="56" y="280" fill="#ffffff" font-size="54" font-weight="900" letter-spacing="-1.5">Seu jogo aqui</text>
-    <text x="58" y="320" fill="#bfdbfe" font-size="19" font-weight="600">Copie esta pasta, troque o conteúdo e entregue.</text>
-
-    <g transform="translate(58 352)">
-      <rect width="128" height="34" rx="17" fill="#ffffff" fill-opacity="0.1" stroke="#ffffff" stroke-opacity="0.2" />
-      <text x="64" y="22" fill="#e2e8f0" font-size="12" font-weight="700" text-anchor="middle">pasta-modelo</text>
-    </g>
-    <g transform="translate(198 352)">
-      <rect width="150" height="34" rx="17" fill="#ffffff" fill-opacity="0.1" stroke="#ffffff" stroke-opacity="0.2" />
-      <text x="75" y="22" fill="#e2e8f0" font-size="12" font-weight="700" text-anchor="middle">HTML + CSS + JS</text>
-    </g>
+  
+  <g stroke="#2d5a47" stroke-width="6" fill="none" stroke-linecap="round">
+    <path d="M 70 90 H 250 V 170 H 140" />
+    <path d="M 550 90 H 730 V 180 H 630" />
+    <path d="M 70 360 H 240 V 290" />
+    <path d="M 560 360 H 730 V 280" />
   </g>
+
+  
+  <g transform="translate(270, 235)">
+    <path d="M 0,0 L 42,-28 A 50,50 0 1,0 42,28 Z" fill="#f59e0b" stroke="#b45309" stroke-width="4" />
+    <circle cx="-6" cy="-22" r="6" fill="#1e293b" />
+  </g>
+
+  
+  <g transform="translate(415, 235)">
+    <circle cx="0" cy="0" r="28" fill="#fde047" stroke="#ca8a04" stroke-width="4" />
+    <text x="0" y="8" font-family="sans-serif" font-size="24" font-weight="bold" fill="#1e293b" text-anchor="middle">42</text>
+  </g>
+
+  
+  <g transform="translate(525, 210)">
+    <rect x="0" y="0" width="56" height="46" rx="6" fill="#f8fafc" stroke="#64748b" stroke-width="3" />
+    <rect x="20" y="0" width="36" height="46" rx="4" fill="#ef4444" />
+    <circle cx="12" cy="18" r="3.5" fill="#0f172a" />
+    <circle cx="26" cy="18" r="3.5" fill="#0f172a" />
+  </g>
+
+  
+  <text x="400" y="115" font-family="sans-serif" font-size="64" font-weight="bold" fill="#fde047" text-anchor="middle" letter-spacing="3">PACGUEL</text>
+  <text x="400" y="152" font-family="sans-serif" font-size="22" fill="#e2e8f0" text-anchor="middle">Desafio de Matemática • 7 × 6 = ?</text>
+  <text x="400" y="388" font-family="sans-serif" font-size="18" fill="#86efac" text-anchor="middle">Por Miguel • Turma 9C</text>
 </svg>

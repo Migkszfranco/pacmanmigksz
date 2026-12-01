@@ -1,16 +1,16 @@
 {
-  "slug": "meu-jogo",
-  "title": "Nome do meu jogo",
-  "author": "Seu nome",
-  "authorClass": "Sua turma",
+  "slug": "pacguel-matematica",
+  "title": "Pacguel",
+  "author": "Miguel",
+  "authorClass": "9C",
   "discipline": "Matemática",
-  "grades": ["6º", "7º"],
-  "tags": ["palavra-chave", "outra-palavra"],
-  "description": "Uma frase curta que explica o que o jogo ensina.",
-  "instructions": "Como jogar, em uma ou duas frases.",
-  "duration": 5,
+  "grades": ["6º ano", "7º ano", "8º ano", "9º ano"],
+  "tags": ["matemática", "cálculo mental", "labirinto", "operações"],
+  "description": "Guie o Pacguel pelo labirinto da sala de aula para comer o resultado certo das contas de matemática enquanto foge das borrachas patrulheiras.",
+  "instructions": "Use as setas do teclado (ou os botões na tela) para mover o Pacguel até o número que resolve a conta do quadro-negro. Você tem 3 vidas e 8 rodadas para vencer.",
+  "duration": "3 min",
   "version": "1.0.0",
   "entry": "index.html",
   "cover": "cover.svg",
-  "createdAt": "2026-11-02"
+  "createdAt": "2026-12-01"
 }

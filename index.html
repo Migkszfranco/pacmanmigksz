@@ -1,48 +1,63 @@
-<!doctype html>
-<html lang="pt-BR" data-theme="light">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="color-scheme" content="light dark" />
-    <title>Modelo de Jogo — Jogos VR</title>
-    <link rel="stylesheet" href="style.css" />
-  </head>
-  <body>
-    <div class="app">
-      <header class="top">
-        <div>
-          <span class="kicker">Modelo</span>
-          <h1 id="title">Clique no Alvo</h1>
-          <p class="subtitle">Troque este jogo pelo seu. O contrato já está pronto.</p>
-        </div>
-        <button id="restart" class="btn" type="button">Reiniciar</button>
-      </header>
-
-      <main>
-        <div class="hud">
-          <span class="pill">Alvos: <strong id="score">0</strong>/<span id="total">10</span></span>
-          <span class="pill">Tempo: <strong id="timer">0,0s</strong></span>
-        </div>
-
-        <div id="board" class="board" aria-label="Área do jogo">
-          <p id="start-hint" class="start-hint">Clique no alvo para começar</p>
-        </div>
-      </main>
-
-      <footer class="bottom">
-        <p>Este é o arquivo <code>game.js</code>. Leia os comentários e adapte.</p>
-      </footer>
-    </div>
-
-    <div id="result" class="overlay" hidden>
-      <div class="modal" role="dialog" aria-modal="true" aria-labelledby="result-title">
-        <div class="modal-icon" aria-hidden="true">🎯</div>
-        <h2 id="result-title">Muito bem!</h2>
-        <p id="result-text">Você concluiu o jogo.</p>
-        <button id="play-again" class="btn btn-primary full" type="button">Jogar de novo</button>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pacguel - Desafio de Matemática</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <!-- Cabeçalho com placar, vidas e tema -->
+    <header class="topo">
+      <div class="titulo-area">
+        <h1>Pacguel</h1>
+        <span class="subtitulo">Sala de Aula Matemática</span>
       </div>
-    </div>
+      <div class="status-painel" aria-live="polite">
+        <div class="stat">Rodada: <strong id="rodada-atual">1/8</strong></div>
+        <div class="stat">Pontos: <strong id="pontuacao">0</strong></div>
+        <div class="stat" id="vidas-container" aria-label="Vidas restantes">❤️❤️❤️</div>
+      </div>
+      <button id="btn-tema" class="btn-secundario" type="button" aria-label="Alternar tema claro e escuro">
+        🌓 Tema
+      </button>
+    </header>
 
-    <script src="game.js"></script>
-  </body>
+    <!-- Quadro com a conta da rodada -->
+    <section class="quadro-conta" aria-live="assertive">
+      <p class="instrucao-curta">Resolva e coma o resultado certo no labirinto:</p>
+      <div id="expressao-matematica" class="expressao">Preparando...</div>
+      <div id="mensagem-feedback" class="feedback" role="status"></div>
+    </section>
+
+    <!-- Área do labirinto (Canvas) -->
+    <section class="arena-jogo">
+      <canvas id="tela-jogo" width="440" height="360" aria-label="Labirinto do jogo Pacguel"></canvas>
+
+      <!-- Tela inicial / fim de jogo sobreposta -->
+      <div id="overlay-tela" class="overlay">
+        <div class="overlay-card">
+          <h2 id="overlay-titulo">Bem-vindo ao Pacguel!</h2>
+          <p id="overlay-texto">
+            Use as setas do teclado ou os botões abaixo para guiar o Pacguel até o número certo da conta. Cuidado com as borrachas!
+          </p>
+          <button id="btn-iniciar" class="btn-principal" type="button">Começar Aula</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Controles direcionais para celular e clique (mínimo 44x44px) -->
+    <nav class="controles-touch" aria-label="Controles direcionais">
+      <button class="btn-dir" data-dir="UP" type="button" aria-label="Mover para cima">▲</button>
+      <div class="linha-meio">
+        <button class="btn-dir" data-dir="LEFT" type="button" aria-label="Mover para esquerda">◀</button>
+        <button class="btn-dir" data-dir="DOWN" type="button" aria-label="Mover para baixo">▼</button>
+        <button class="btn-dir" data-dir="RIGHT" type="button" aria-label="Mover para direita">▶</button>
+      </div>
+    </nav>
+  </main>
+
+  <script src="game.js"></script>
+</body>
 </html>
